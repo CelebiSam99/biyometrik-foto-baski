@@ -2,7 +2,7 @@
 
 Fotoğrafı yükle, biyometrik orana kırp, kâğıda diz ve kaliteden kayıp olmadan yazdır.
 
-**[▶ Canlı uygulamayı tarayıcıda aç](https://celebisam99.github.io/biyometrik-foto-baski/)**  ·  **[⬇ Son sürümü indir](https://github.com/CelebiSam99/biyometrik-foto-baski/releases/latest)**
+**[▶ Canlı uygulamayı tarayıcıda aç](https://celebisam99.github.io/biyometrik-foto-baski/)**  ·  **[⬇ İndir](#indirme)**
 
 ![Uygulama ekranı](docs/ekran.png)
 
@@ -10,13 +10,13 @@ Fotoğrafı yükle, biyometrik orana kırp, kâğıda diz ve kaliteden kayıp ol
 
 | Sistem | Dosya |
 |---|---|
-| Windows 10/11, 64 bit | [FotoBaski-Kurulum-x64.exe](https://github.com/CelebiSam99/biyometrik-foto-baski/releases/latest/download/FotoBaski-Kurulum-x64.exe) |
-| Windows 10/11, 32 bit | [FotoBaski-Kurulum-x86.exe](https://github.com/CelebiSam99/biyometrik-foto-baski/releases/latest/download/FotoBaski-Kurulum-x86.exe) |
-| Windows 7, 64 bit | [FotoBaski-Kurulum-Win7-x64.exe](https://github.com/CelebiSam99/biyometrik-foto-baski/releases/latest/download/FotoBaski-Kurulum-Win7-x64.exe) |
-| Windows 7, 32 bit | [FotoBaski-Kurulum-Win7-x86.exe](https://github.com/CelebiSam99/biyometrik-foto-baski/releases/latest/download/FotoBaski-Kurulum-Win7-x86.exe) |
-| Kurulumsuz exe'ler, HTML, SHA256 | [FotoBaski-Diger-Dosyalar.zip](https://github.com/CelebiSam99/biyometrik-foto-baski/releases/latest/download/FotoBaski-Diger-Dosyalar.zip) |
+| Windows 10/11, 64 bit | [FotoBaski-Kurulum-x64.exe](https://github.com/CelebiSam99/biyometrik-foto-baski/raw/main/indir/FotoBaski-Kurulum-x64.exe) |
+| Windows 10/11, 32 bit | [FotoBaski-Kurulum-x86.exe](https://github.com/CelebiSam99/biyometrik-foto-baski/raw/main/indir/FotoBaski-Kurulum-x86.exe) |
+| Windows 7, 64 bit | [FotoBaski-Kurulum-Win7-x64.exe](https://github.com/CelebiSam99/biyometrik-foto-baski/raw/main/indir/FotoBaski-Kurulum-Win7-x64.exe) |
+| Windows 7, 32 bit | [FotoBaski-Kurulum-Win7-x86.exe](https://github.com/CelebiSam99/biyometrik-foto-baski/raw/main/indir/FotoBaski-Kurulum-Win7-x86.exe) |
+| Kurulumsuz exe'ler, HTML, SHA256 | [FotoBaski-Diger-Dosyalar.zip](https://github.com/CelebiSam99/biyometrik-foto-baski/raw/main/indir/FotoBaski-Diger-Dosyalar.zip) |
 
-Kurulumlar dijital imzalı değildir; Windows "bilinmeyen yayıncı" uyarısı gösterebilir. Dosyaları `SHA256SUMS.txt` ile doğrulayabilirsin. Uygulama internetsiz çalışır (yalnız otomatik yüz/göz bulma modeli ilk kullanımda indirilir).
+Kurulumlar dijital imzalı değildir; Windows "bilinmeyen yayıncı" uyarısı gösterebilir. Dosyaları [SHA256SUMS.txt](https://github.com/CelebiSam99/biyometrik-foto-baski/raw/main/indir/SHA256SUMS.txt) ile doğrulayabilirsin. Uygulama internetsiz çalışır (yalnız otomatik yüz/göz bulma modeli ilk kullanımda indirilir).
 
 ## Özellikler
 
